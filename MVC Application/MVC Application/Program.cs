@@ -25,5 +25,7 @@ app.MapControllerRoute(
     pattern: "{controller=Home}/{action=Index}/{id?}")
     .WithStaticAssets();
 
+Console.WriteLine("Welcome!");
+Console.WriteLine("Thank you for visiting!");
 
 app.Run();
